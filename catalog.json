@@ -38,6 +38,18 @@
    "credit": "DrumGizmo team, DRS Kit (SFZ by kinwie)"
   },
   {
+   "id": "gogodze_kit",
+   "name": "Drum kit (Gogodze Phu)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 204456,
+   "sha256": "81ae0f5a06175af37def2c2ad79189707b8b0f9562e4b6a24794d3263947f320",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/gogodze_kit-1/gogodze_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Gogodze Phu Vol II"
+  },
+  {
    "id": "muldjord_kit",
    "name": "Drum kit (Muldjord)",
    "category": "DRUMS",
@@ -314,6 +326,18 @@
    "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
+   "id": "clavisynth",
+   "name": "Clavisynth (TX81Z)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 1090215,
+   "sha256": "ce20bb7429976e49435927e7b12992349a038b5317101115077b0d767753cd2b",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/clavisynth-1/clavisynth-1.zip",
+   "nearest": "FM_PIANO",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "salamander_grand",
    "name": "Concert grand (Salamander)",
    "category": "KEYS",
@@ -338,6 +362,18 @@
    "credit": "Greg Sullivan, E-Pianos: Yamaha CP80"
   },
   {
+   "id": "kawai_grand",
+   "name": "Grand piano (Kawai)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 2964916,
+   "sha256": "714d3acb43634024b1c67a014e46d14f0e6c99af497d3b6b20260db655512582",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/kawai_grand-1/kawai_grand-1.zip",
+   "nearest": "GRAND_PIANO",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "osiris_piano",
    "name": "Grand piano (Osiris)",
    "category": "KEYS",
@@ -348,6 +384,18 @@
    "nearest": "GRAND_PIANO",
    "licence": "CC0 1.0",
    "credit": "Osiris Piano"
+  },
+  {
+   "id": "steinway_b",
+   "name": "Grand piano (Steinway B)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 1947874,
+   "sha256": "59160f705f1a9cfebb91fc87c8a8b48bbcd9c2260f39aa05d179c6b8e59e31e3",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/steinway_b-1/steinway_b-1.zip",
+   "nearest": "GRAND_PIANO",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
    "id": "hand_chimes",
@@ -374,6 +422,18 @@
    "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
+   "id": "italian_harpsichord",
+   "name": "Harpsichord (Italian)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 404800,
+   "sha256": "5e4c927d975eb94123e6f48b73f74d6f09d4bf079a4399e228c01910516bddf4",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/italian_harpsichord-1/italian_harpsichord-1.zip",
+   "nearest": "HARP",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "kalimba",
    "name": "Kalimba",
    "category": "KEYS",
@@ -381,6 +441,30 @@
    "size": 188532,
    "sha256": "14baa8133566a099beb31a875fb7ac7ee4fe72d92e4869a4cd82a062e664131e",
    "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/kalimba-1/kalimba-1.zip",
+   "nearest": "MARIMBA",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
+   "id": "kalimba_tanzania",
+   "name": "Kalimba (Tanzania)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 226307,
+   "sha256": "64c342fa8908763f9ecb54037b590cfd2f0af066a0ca55fd1017c9a068678bbb",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/kalimba_tanzania-1/kalimba_tanzania-1.zip",
+   "nearest": "MARIMBA",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
+   "id": "mbira",
+   "name": "Mbira (Nyamaropa)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 335504,
+   "sha256": "2c15b22d3307ae5f1957ee0b1125c18105915fa4bb265d8f0dc87e56f82ba91b",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/mbira-1/mbira-1.zip",
    "nearest": "MARIMBA",
    "licence": "CC0 1.0",
    "credit": "Versilian Community Sample Library, Versilian Studios"
@@ -398,6 +482,18 @@
    "credit": "Jeff Learman, jSteelDrum"
   },
   {
+   "id": "knight_upright",
+   "name": "Upright piano (Knight)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 1139447,
+   "sha256": "26bff22362a0cea97c1bc75bd34a3c4f4f3f64afaecf68dc00da8cf352d0eff5",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/knight_upright-1/knight_upright-1.zip",
+   "nearest": "UPRIGHT_PIANO",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "upright_nr1",
    "name": "Upright piano (Nr. 1)",
    "category": "KEYS",
@@ -408,6 +504,18 @@
    "nearest": "UPRIGHT_PIANO",
    "licence": "CC0 1.0",
    "credit": "VS Chamber Orchestra 2 Community Edition, Versilian Studios"
+  },
+  {
+   "id": "yamaha_upright",
+   "name": "Upright piano (Yamaha)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 543393,
+   "sha256": "20a5e90e2d087ee80c56ae8e9af0cece798351c6e5f88d664e4fecce80b4bf4f",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/yamaha_upright-1/yamaha_upright-1.zip",
+   "nearest": "UPRIGHT_PIANO",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
    "id": "vibraphone",
@@ -554,6 +662,18 @@
    "credit": "Erhu"
   },
   {
+   "id": "folk_harp",
+   "name": "Folk harp",
+   "category": "STRINGS",
+   "version": 1,
+   "size": 663084,
+   "sha256": "74810523c229daa1b30a6a5c322b10e057c158cbe3053602788053370af1ae65",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/folk_harp-1/folk_harp-1.zip",
+   "nearest": "HARP",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "solo_cello",
    "name": "Solo cello",
    "category": "STRINGS",
@@ -674,6 +794,18 @@
    "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
+   "id": "chromatic_harmonica",
+   "name": "Harmonica (chromatic)",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 153059,
+   "sha256": "4c55701483a57ec4c9c00073a792c94dd2bc0b5cadb8b4b6441c31dc0fcb212a",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/chromatic_harmonica-1/chromatic_harmonica-1.zip",
+   "nearest": "ACCORDION",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "piccolo",
    "name": "Piccolo",
    "category": "WOODWINDS",
@@ -684,6 +816,30 @@
    "nearest": "FLUTE",
    "licence": "CC0 1.0",
    "credit": "VS Chamber Orchestra 2 Community Edition, Versilian Studios"
+  },
+  {
+   "id": "alto_recorder",
+   "name": "Recorder (alto)",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 116899,
+   "sha256": "e146aa95917ab6eea4cac8c820f75892fe043026f3d25a083631c57564e2e402",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/alto_recorder-1/alto_recorder-1.zip",
+   "nearest": "FLUTE",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
+   "id": "bass_recorder",
+   "name": "Recorder (bass)",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 107459,
+   "sha256": "877878bcbf9162f3c4df29702a5d5456ff3eed2e04ac90629ecad1349403b1be",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/bass_recorder-1/bass_recorder-1.zip",
+   "nearest": "FLUTE",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
    "id": "soprano_recorder",
@@ -710,6 +866,18 @@
    "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
+   "id": "saxello",
+   "name": "Saxello",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 171133,
+   "sha256": "94ec82a85c0b9e02b3bb88469a817708f3a494a292b0b7644f9a1e1ff94636d0",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/saxello-1/saxello-1.zip",
+   "nearest": "SAXOPHONE",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
    "id": "soprano_sax",
    "name": "Soprano sax",
    "category": "WOODWINDS",
@@ -720,6 +888,18 @@
    "nearest": "SAXOPHONE",
    "licence": "CC BY 4.0",
    "credit": "MTG (Universitat Pompeu Fabra), Solo Sax"
+  },
+  {
+   "id": "tenor_sax",
+   "name": "Tenor sax",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 268871,
+   "sha256": "14e49fbc6e6df71ae2c6fbe879626800301d310e96853e8442ff3bf111a145f4",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/tenor_sax-1/tenor_sax-1.zip",
+   "nearest": "SAXOPHONE",
+   "licence": "CC0 1.0",
+   "credit": "Versilian Community Sample Library, Versilian Studios"
   }
  ]
 }
