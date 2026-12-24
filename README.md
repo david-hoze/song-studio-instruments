@@ -9,9 +9,48 @@ free-licensed recordings (CC0, CC BY, public domain or MIT), credited below and 
 
 | Instrument | Id | From | Licence | Size |
 |---|---|---|---|---|
+| Synth brass | `synth_brass2` | FreePats, Synth Brass #2 | CC0 1.0 | 67 KB |
+| Acoustic guitar | `acoustic_guitar` | Karoryfer Samples, Shiny guitar | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 1006 KB |
+| Banjo (ganjo) | `banjo` | itsclipping, ganjo | CC0 1.0 | 85 KB |
+| Bass guitar (bright) | `swag_bass` | Karoryfer Samples, Swagbass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 807 KB |
+| Bass guitar (dark) | `dark_bass` | Karoryfer Samples, Black and blue basses | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 768 KB |
+| Dan tranh | `dan_tranh` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 219 KB |
+| Electric guitar, clean (Emily) | `clean_guitar` | Karoryfer Samples, Emily guitar | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 848 KB |
+| Electric guitar, twang | `twang_guitar` | Karoryfer Samples, Black and green guitars | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 799 KB |
+| Strumstick | `strumstick` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 350 KB |
+| Upright bass, plucked | `upright_bass_pizz` | Karoryfer Samples, Meatbass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 442 KB |
+| Zither | `zither` | Hungarian zither | CC0 1.0 | 224 KB |
+| Balafon | `balafon` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 102 KB |
 | Concert grand (Salamander) | `salamander_grand` | Salamander Grand Piano V3, Alexander Holm (Yamaha C5) | CC BY 3.0 | 2971 KB |
+| Electric grand (CP80) | `cp80` | Greg Sullivan, E-Pianos: Yamaha CP80 | CC BY 3.0 | 835 KB |
+| Grand piano (Osiris) | `osiris_piano` | Osiris Piano | CC0 1.0 | 1812 KB |
+| Hand chimes | `hand_chimes` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 93 KB |
+| Harpsichord | `harpsichord` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 381 KB |
+| Kalimba | `kalimba` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 184 KB |
+| Steel drum | `steel_drum` | Jeff Learman, jSteelDrum | The Unlicense (public domain) | 102 KB |
+| Upright piano (Nr. 1) | `upright_nr1` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 1048 KB |
+| Vibraphone | `vibraphone` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 311 KB |
+| Button accordion | `button_accordion` | FreePats, Button Accordion HN | CC0 1.0 | 190 KB |
+| Church organ | `church_organ` | FreePats, Church Organ Emulation | CC0 1.0 | 72 KB |
+| Renaissance organ | `renaissance_organ` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 100 KB |
+| Rock organ | `rock_organ` | FreePats, Rock Organ Emulation | CC0 1.0 | 141 KB |
+| Bowed psaltery | `bowed_psaltery` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 63 KB |
 | Cello section | `cello` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 292 KB |
+| Concert harp | `concert_harp` | Versilian Studios, Etherealwinds Harp II CE | CC BY 4.0 | 876 KB |
+| Double bass, bowed | `double_bass_arco` | D. Smolken, Rubner double bass | CC0 1.0 | 337 KB |
+| Erhu | `erhu` | Erhu | CC0 1.0 | 109 KB |
+| Solo cello | `solo_cello` | Karoryfer Samples, Big Cat cello | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 708 KB |
 | Solo violin | `solo_violin` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 246 KB |
+| Alto sax | `alto_sax` | MTG (Universitat Pompeu Fabra), Solo Sax | CC BY 4.0 | 331 KB |
+| Bagpipes | `bagpipes` | Karoryfer Samples, Squidpipes | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 168 KB |
+| Baritone sax | `baritone_sax` | MTG (Universitat Pompeu Fabra), Solo Sax | CC BY 4.0 | 437 KB |
+| Bass sax | `bass_sax` | Karoryfer Samples, Bear sax | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 410 KB |
 | Bassoon | `bassoon` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 174 KB |
+| Flute (Ixox) | `flute_ixox` | Xavier Hosxe, Ixox Flute | CC BY 4.0 | 363 KB |
+| Harmonica | `harmonica` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 115 KB |
+| Piccolo | `piccolo` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 53 KB |
+| Recorder (soprano) | `soprano_recorder` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 113 KB |
+| Recorder (tenor) | `tenor_recorder` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 106 KB |
+| Soprano sax | `soprano_sax` | MTG (Universitat Pompeu Fabra), Solo Sax | CC BY 4.0 | 331 KB |
 
 The packs are free to use under their sources' licences; credit the sources as above where they ask for it (CC BY).
