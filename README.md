@@ -10,6 +10,12 @@ free-licensed recordings (CC0, CC BY, public domain or MIT), credited below and 
 | Instrument | Id | From | Licence | Size |
 |---|---|---|---|---|
 | Synth brass | `synth_brass2` | FreePats, Synth Brass #2 | CC0 1.0 | 67 KB |
+| Drum kit (Big Rusty) | `rusty_kit` | Karoryfer Samples, Big Rusty Drums | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 352 KB |
+| Drum kit (DRS) | `drs_kit` | DrumGizmo team, DRS Kit (SFZ by kinwie) | CC BY 4.0 | 306 KB |
+| Drum kit (Muldjord) | `muldjord_kit` | DrumGizmo team, Muldjord Kit (SFZ by kinwie) | CC BY 4.0 | 292 KB |
+| Drum kit (Naked Drums) | `naked_kit` | Wilkinson Audio, Naked Drums | CC BY 4.0 | 342 KB |
+| Drum kit (Swirly) | `swirly_kit` | Karoryfer Samples, Swirly Drums | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 296 KB |
+| Drum kit (Unruly) | `unruly_kit` | Karoryfer Samples, Unruly Drums | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 363 KB |
 | Acoustic guitar | `acoustic_guitar` | Karoryfer Samples, Shiny guitar | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 1006 KB |
 | Banjo (ganjo) | `banjo` | itsclipping, ganjo | CC0 1.0 | 85 KB |
 | Bass guitar (bright) | `swag_bass` | Karoryfer Samples, Swagbass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 807 KB |

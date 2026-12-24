@@ -14,6 +14,78 @@
    "credit": "FreePats, Synth Brass #2"
   },
   {
+   "id": "rusty_kit",
+   "name": "Drum kit (Big Rusty)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 361148,
+   "sha256": "12d75ba88f4fa4148663e1762e131c14b88b2d3e29db5f77354987f2192774d9",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/rusty_kit-1/rusty_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Big Rusty Drums"
+  },
+  {
+   "id": "drs_kit",
+   "name": "Drum kit (DRS)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 313573,
+   "sha256": "08ecaea9d6c906cf2701aa0ddfbfeeaab1b0ef8ef1afe39b867aefb18b5f5b30",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/drs_kit-1/drs_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC BY 4.0",
+   "credit": "DrumGizmo team, DRS Kit (SFZ by kinwie)"
+  },
+  {
+   "id": "muldjord_kit",
+   "name": "Drum kit (Muldjord)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 299615,
+   "sha256": "3f01ce2512402ce9c6e8ffbf87ca2dad60767e2613902cbdce431a312118eb2d",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/muldjord_kit-1/muldjord_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC BY 4.0",
+   "credit": "DrumGizmo team, Muldjord Kit (SFZ by kinwie)"
+  },
+  {
+   "id": "naked_kit",
+   "name": "Drum kit (Naked Drums)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 351176,
+   "sha256": "3c3ecc945b27b2b6cc6e0eb9dddad41a00f28caf3479b001b95d3ebb6b886ab5",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/naked_kit-1/naked_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC BY 4.0",
+   "credit": "Wilkinson Audio, Naked Drums"
+  },
+  {
+   "id": "swirly_kit",
+   "name": "Drum kit (Swirly)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 303545,
+   "sha256": "47a17894c3655f4405f17584e7843c12cd01f78e0b716d20b197508f26dcb3aa",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/swirly_kit-1/swirly_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Swirly Drums"
+  },
+  {
+   "id": "unruly_kit",
+   "name": "Drum kit (Unruly)",
+   "category": "DRUMS",
+   "version": 1,
+   "size": 372182,
+   "sha256": "b0f7e3328a634f5a1a5c19916866d1670c5058b0a2c33b304b784120de5e60f7",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/unruly_kit-1/unruly_kit-1.zip",
+   "nearest": "DRUM_KIT",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Unruly Drums"
+  },
+  {
    "id": "acoustic_guitar",
    "name": "Acoustic guitar",
    "category": "GUITAR",
