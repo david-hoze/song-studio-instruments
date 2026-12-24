@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "salamander_grand",
+   "name": "Concert grand (Salamander)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 3043090,
+   "sha256": "9b327b6b9e6044d0536f92af3b4060d28dc8283f0bb03d76a2cbe3264fea7ba0",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/salamander_grand-1/salamander_grand-1.zip",
+   "nearest": "GRAND_PIANO",
+   "licence": "CC BY 3.0",
+   "credit": "Salamander Grand Piano V3, Alexander Holm (Yamaha C5)"
+  },
+  {
+   "id": "cello",
+   "name": "Cello section",
+   "category": "STRINGS",
+   "version": 1,
+   "size": 299662,
+   "sha256": "1de063a200ef2818d74ba9897d6776abf2f60ebcb0b9800c0d42ec5bbea6004b",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/cello-1/cello-1.zip",
+   "nearest": "VIOLA",
+   "licence": "CC0 1.0",
+   "credit": "VS Chamber Orchestra 2 Community Edition, Versilian Studios"
+  },
+  {
+   "id": "solo_violin",
+   "name": "Solo violin",
+   "category": "STRINGS",
+   "version": 1,
+   "size": 252407,
+   "sha256": "ef621395b3ad158a7f613346c6e9754b5cd4bf97892c269bdccc329d853107e4",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/solo_violin-1/solo_violin-1.zip",
+   "nearest": "VIOLINS",
+   "licence": "CC0 1.0",
+   "credit": "VS Chamber Orchestra 2 Community Edition, Versilian Studios"
+  },
+  {
+   "id": "bassoon",
+   "name": "Bassoon",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 179042,
+   "sha256": "0f81f3027ee1846f672f1ad740042c00e68a6f2c436a61d58f633bf424de8a48",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/bassoon-1/bassoon-1.zip",
+   "nearest": "CLARINET",
+   "licence": "CC0 1.0",
+   "credit": "VS Chamber Orchestra 2 Community Edition, Versilian Studios"
+  }
+ ]
+}
