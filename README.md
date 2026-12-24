@@ -18,12 +18,20 @@ free-licensed recordings (CC0, CC BY, public domain or MIT), credited below and 
 | Drum kit (Unruly) | `unruly_kit` | Karoryfer Samples, Unruly Drums | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 363 KB |
 | Acoustic guitar | `acoustic_guitar` | Karoryfer Samples, Shiny guitar | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 1006 KB |
 | Banjo (ganjo) | `banjo` | itsclipping, ganjo | CC0 1.0 | 85 KB |
+| Bass guitar (Big Little) | `big_little_bass` | Karoryfer Samples, Big Little Bass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 626 KB |
+| Bass guitar (Fashion) | `fashion_bass` | Karoryfer Samples, Fashionbass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 906 KB |
+| Bass guitar (Growly) | `growly_bass` | Karoryfer Samples, Growlybass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 747 KB |
+| Bass guitar (Pasta) | `pasta_bass` | Karoryfer Samples, Pastabass (spaghetti) | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 899 KB |
+| Bass guitar (Sneaky) | `sneaky_bass` | Karoryfer Samples, Sneakybass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 220 KB |
 | Bass guitar (bright) | `swag_bass` | Karoryfer Samples, Swagbass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 807 KB |
 | Bass guitar (dark) | `dark_bass` | Karoryfer Samples, Black and blue basses | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 768 KB |
+| Cithara barbarica | `cithara` | Cithara barbarica | CC0 1.0 | 208 KB |
 | Dan tranh | `dan_tranh` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 219 KB |
 | Electric guitar, clean (Emily) | `clean_guitar` | Karoryfer Samples, Emily guitar | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 848 KB |
 | Electric guitar, twang | `twang_guitar` | Karoryfer Samples, Black and green guitars | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 799 KB |
+| Electric upright bass (Ergo) | `ergo_bass` | Karoryfer Samples, Ergo | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 772 KB |
 | Strumstick | `strumstick` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 350 KB |
+| Tagelharpa, plucked (Horse Pulse) | `horse_pulse` | Karoryfer Samples, HorsePulse | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 130 KB |
 | Upright bass, plucked | `upright_bass_pizz` | Karoryfer Samples, Meatbass | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 442 KB |
 | Zither | `zither` | Hungarian zither | CC0 1.0 | 224 KB |
 | Balafon | `balafon` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 102 KB |
@@ -36,10 +44,12 @@ free-licensed recordings (CC0, CC BY, public domain or MIT), credited below and 
 | Steel drum | `steel_drum` | Jeff Learman, jSteelDrum | The Unlicense (public domain) | 102 KB |
 | Upright piano (Nr. 1) | `upright_nr1` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 1048 KB |
 | Vibraphone | `vibraphone` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 311 KB |
+| Vibraphone (MSLP) | `mslp_vibes` | Bandshed, MSLP Vibes | CC BY 3.0 | 170 KB |
 | Button accordion | `button_accordion` | FreePats, Button Accordion HN | CC0 1.0 | 190 KB |
 | Church organ | `church_organ` | FreePats, Church Organ Emulation | CC0 1.0 | 72 KB |
 | Renaissance organ | `renaissance_organ` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 100 KB |
 | Rock organ | `rock_organ` | FreePats, Rock Organ Emulation | CC0 1.0 | 141 KB |
+| Transistor organ (Caveman Cosmonaut) | `transistor_organ` | Karoryfer Samples, Caveman Cosmonaut (Unitra B-11 organ) | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 140 KB |
 | Bowed psaltery | `bowed_psaltery` | Versilian Community Sample Library, Versilian Studios | CC0 1.0 | 63 KB |
 | Cello section | `cello` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 292 KB |
 | Concert harp | `concert_harp` | Versilian Studios, Etherealwinds Harp II CE | CC BY 4.0 | 876 KB |
@@ -48,6 +58,7 @@ free-licensed recordings (CC0, CC BY, public domain or MIT), credited below and 
 | Solo cello | `solo_cello` | Karoryfer Samples, Big Cat cello | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 708 KB |
 | Solo violin | `solo_violin` | VS Chamber Orchestra 2 Community Edition, Versilian Studios | CC0 1.0 | 246 KB |
 | Alto sax | `alto_sax` | MTG (Universitat Pompeu Fabra), Solo Sax | CC BY 4.0 | 331 KB |
+| Alto sax (Weresax) | `weresax` | Karoryfer Samples, Weresax | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 243 KB |
 | Bagpipes | `bagpipes` | Karoryfer Samples, Squidpipes | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 168 KB |
 | Baritone sax | `baritone_sax` | MTG (Universitat Pompeu Fabra), Solo Sax | CC BY 4.0 | 437 KB |
 | Bass sax | `bass_sax` | Karoryfer Samples, Bear sax | CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use) | 410 KB |

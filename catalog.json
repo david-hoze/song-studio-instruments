@@ -110,6 +110,66 @@
    "credit": "itsclipping, ganjo"
   },
   {
+   "id": "big_little_bass",
+   "name": "Bass guitar (Big Little)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 641854,
+   "sha256": "9e7fd1831c1d41aa90b195f41b4dc372fa4a4d5794899f98d17d780e04bb4213",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/big_little_bass-1/big_little_bass-1.zip",
+   "nearest": "BASS_GUITAR",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Big Little Bass"
+  },
+  {
+   "id": "fashion_bass",
+   "name": "Bass guitar (Fashion)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 928198,
+   "sha256": "bf1a4d61d5481fba797dfcc3f1c4f42556ff6f0e1ddb9beb76f2039f1bcdef8a",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/fashion_bass-1/fashion_bass-1.zip",
+   "nearest": "BASS_GUITAR",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Fashionbass"
+  },
+  {
+   "id": "growly_bass",
+   "name": "Bass guitar (Growly)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 765346,
+   "sha256": "df9fadf0913802b864c3dbfbfb61cf115cccdea9626b94e069e3bcb82084b5b5",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/growly_bass-1/growly_bass-1.zip",
+   "nearest": "BASS_GUITAR",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Growlybass"
+  },
+  {
+   "id": "pasta_bass",
+   "name": "Bass guitar (Pasta)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 920647,
+   "sha256": "1af14e909a9117d031090fd03b31de1890541588c5b284546ffa1ad7e42b9a75",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/pasta_bass-1/pasta_bass-1.zip",
+   "nearest": "BASS_GUITAR",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Pastabass (spaghetti)"
+  },
+  {
+   "id": "sneaky_bass",
+   "name": "Bass guitar (Sneaky)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 225864,
+   "sha256": "6500c26b9cb9e1efc6b42e2db81ec3c0178fee3d8f55d13f06083076367dd237",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/sneaky_bass-1/sneaky_bass-1.zip",
+   "nearest": "BASS_GUITAR",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Sneakybass"
+  },
+  {
    "id": "swag_bass",
    "name": "Bass guitar (bright)",
    "category": "GUITAR",
@@ -132,6 +192,18 @@
    "nearest": "BASS_GUITAR",
    "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
    "credit": "Karoryfer Samples, Black and blue basses"
+  },
+  {
+   "id": "cithara",
+   "name": "Cithara barbarica",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 213424,
+   "sha256": "b8743c6744911f49cbd9ccc9037172e3e0655480bb37868d692c30f30d66d6cd",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/cithara-1/cithara-1.zip",
+   "nearest": "HARP",
+   "licence": "CC0 1.0",
+   "credit": "Cithara barbarica"
   },
   {
    "id": "dan_tranh",
@@ -170,6 +242,18 @@
    "credit": "Karoryfer Samples, Black and green guitars"
   },
   {
+   "id": "ergo_bass",
+   "name": "Electric upright bass (Ergo)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 790701,
+   "sha256": "f881ee5c993b735d14b61e625c140dd2db67f7f67bac24625ec7c5b3d9feb99c",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/ergo_bass-1/ergo_bass-1.zip",
+   "nearest": "DOUBLE_BASS",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Ergo"
+  },
+  {
    "id": "strumstick",
    "name": "Strumstick",
    "category": "GUITAR",
@@ -180,6 +264,18 @@
    "nearest": "CLASSICAL_GUITAR",
    "licence": "CC0 1.0",
    "credit": "Versilian Community Sample Library, Versilian Studios"
+  },
+  {
+   "id": "horse_pulse",
+   "name": "Tagelharpa, plucked (Horse Pulse)",
+   "category": "GUITAR",
+   "version": 1,
+   "size": 133640,
+   "sha256": "a0784c579341b9522ba6fffe5ef5cdd957d043ea33e1c484066588bbe4c10c7d",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/horse_pulse-1/horse_pulse-1.zip",
+   "nearest": "HARP",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, HorsePulse"
   },
   {
    "id": "upright_bass_pizz",
@@ -326,6 +422,18 @@
    "credit": "Versilian Community Sample Library, Versilian Studios"
   },
   {
+   "id": "mslp_vibes",
+   "name": "Vibraphone (MSLP)",
+   "category": "KEYS",
+   "version": 1,
+   "size": 174702,
+   "sha256": "88613b3fb1df4ed71ef190f603e8f6f2dd41dae72b4a96d20f70762b6a649269",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/mslp_vibes-1/mslp_vibes-1.zip",
+   "nearest": "MARIMBA",
+   "licence": "CC BY 3.0",
+   "credit": "Bandshed, MSLP Vibes"
+  },
+  {
    "id": "button_accordion",
    "name": "Button accordion",
    "category": "ORGAN",
@@ -372,6 +480,18 @@
    "nearest": "DRAWBAR_ORGAN",
    "licence": "CC0 1.0",
    "credit": "FreePats, Rock Organ Emulation"
+  },
+  {
+   "id": "transistor_organ",
+   "name": "Transistor organ (Caveman Cosmonaut)",
+   "category": "ORGAN",
+   "version": 1,
+   "size": 143718,
+   "sha256": "fc210cfc7cf78e3a0ab5bc76c53a7001e0ed9685636d5e8d5a5b623d46e0eff8",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/transistor_organ-1/transistor_organ-1.zip",
+   "nearest": "DRAWBAR_ORGAN",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Caveman Cosmonaut (Unitra B-11 organ)"
   },
   {
    "id": "bowed_psaltery",
@@ -468,6 +588,18 @@
    "nearest": "SAXOPHONE",
    "licence": "CC BY 4.0",
    "credit": "MTG (Universitat Pompeu Fabra), Solo Sax"
+  },
+  {
+   "id": "weresax",
+   "name": "Alto sax (Weresax)",
+   "category": "WOODWINDS",
+   "version": 1,
+   "size": 249306,
+   "sha256": "dc9fbf73ba5a603985a1015b3f60a5c132ec65345808e2a94bb65cfa64ba98f4",
+   "url": "https://github.com/david-hoze/song-studio-instruments/releases/download/weresax-1/weresax-1.zip",
+   "nearest": "SAXOPHONE",
+   "licence": "CC0 1.0 (Karoryfer Samples: royalty-free for all commercial and non-commercial use)",
+   "credit": "Karoryfer Samples, Weresax"
   },
   {
    "id": "bagpipes",
